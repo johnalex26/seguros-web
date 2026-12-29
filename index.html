@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Asesoría en Seguros | Protección a tu medida</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Barra de navegación -->
+  <header class="navbar">
+    <div class="contenedor nav-flex">
+      <a href="#inicio" class="logo">G & C <span>Seguros</span></a>
+      <nav class="menu">
+        <a href="#servicios">Servicios</a>
+        <a href="#beneficios">Por qué elegirnos</a>
+        <a href="#cotizar" class="btn-nav">Solicitar cotización</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Portada principal (Hero) -->
+  <section id="inicio" class="hero">
+    <div class="contenedor hero-grid">
+      <div>
+        <span class="etiqueta">Asesoría personalizada en Colombia</span>
+        <h1>Protege lo que más valoras con respaldo y claridad</h1>
+        <p>
+          Te acompañamos a comparar y elegir la mejor póliza según tus necesidades,
+          tu presupuesto y el respaldo de las aseguradoras líderes del mercado.
+        </p>
+        <div class="hero-botones">
+          <a href="#cotizar" class="btn-primario">Cotizar ahora</a>
+          <a href="#servicios" class="btn-secundario">Ver seguros</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <h3>Atención directa</h3>
+        <p>Sin call centers ni trámites confusos. Un asesor real te acompaña en cada paso, desde la cotización hasta una eventual reclamación.</p>
+        <ul class="lista-check">
+          <li>✓ Comparativa de varias aseguradoras</li>
+          <li>✓ Acompañamiento en siniestros</li>
+          <li>✓ Renovaciones sin sorpresas</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+ <!-- Sección de Servicios (Personas y Empresas) -->
+  <section id="servicios" class="seccion">
+    <div class="contenedor">
+      <div class="seccion-header">
+        <h2>Nuestros Servicios</h2>
+        <p>Soluciones especializadas de protección para personas, familias, empresas y proyectos de ingeniería.</p>
+      </div>
+
+      <h3 class="subtitulo-categoria">Para Personas y Familias</h3>
+      <div class="grid-servicios grid-personas">
+        <article class="tarjeta-servicio">
+          <h3>Seguro de Autos</h3>
+          <p>Cobertura todo riesgo contra choques, hurto, daños a terceros y asistencia en carretera.</p>
+        </article>
+
+        <article class="tarjeta-servicio">
+          <h3>Seguro de Vida</h3>
+          <p>Tranquilidad financiera para tu familia en caso de imprevistos, invalidez o fallecimiento.</p>
+        </article>
+
+        <article class="tarjeta-servicio">
+          <h3>Seguro de Salud</h3>
+          <p>Acceso ágil a especialistas, hospitalización y urgencias con las mejores clínicas.</p>
+        </article>
+
+        <article class="tarjeta-servicio">
+          <h3>Seguro de Hogar</h3>
+          <p>Protección integral para tu vivienda y tus bienes frente a incendio, terremoto o hurto.</p>
+        </article>
+      </div>
+
+      <h3 class="subtitulo-categoria">Para Empresas e Ingeniería</h3>
+      <div class="grid-servicios">
+        <article class="tarjeta-servicio">
+          <h3>Fianzas y Cumplimiento</h3>
+          <p>Respaldo para contratos estatales y privados, seriedad de oferta, anticipos y estabilidad.</p>
+        </article>
+
+        <article class="tarjeta-servicio">
+          <h3>Obras Civiles</h3>
+          <p>Pólizas Todo Riesgo Construcción y Montaje para proteger proyectos de infraestructura.</p>
+        </article>
+
+        <article class="tarjeta-servicio">
+          <h3>Rotura de Maquinaria</h3>
+          <p>Cobertura ante daños accidentales, eléctricos o mecánicos en equipos y maquinaria industrial.</p>
+        </article>
+
+        <article class="tarjeta-servicio">
+          <h3>Transportes</h3>
+          <p>Protección para mercancías y carga en tránsito terrestre, aéreo o marítimo.</p>
+        </article>
+
+        <article class="tarjeta-servicio">
+          <h3>Navegación y Casco (NC)</h3>
+          <p>Aseguramiento especializado para embarcaciones, naves y operaciones marítimas o fluviales.</p>
+        </article>
+
+        <article class="tarjeta-servicio">
+          <h3>ARL y Riesgos Laborales</h3>
+          <p>Asesoría en afiliación y gestión de riesgos para trabajadores independientes y empresas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Formulario de Cotización (Aquí conectaremos Supabase / SQL) -->
+  <section id="cotizar" class="seccion">
+    <div class="contenedor cotizar-wrap">
+      <div class="cotizar-info">
+        <h2>Solicitar asesoría o cotización</h2>
+        <p>Déjanos tus datos y el tipo de seguro que te interesa. Nos pondremos en contacto contigo muy pronto.</p>
+        <p class="dato-contacto"><strong>WhatsApp / Tel:</strong> +57 300 000 0000</p>
+        <p class="dato-contacto"><strong>Correo:</strong> asesor@ejemplo.com</p>
+      </div>
+
+      <form id="form-cotizacion" class="formulario">
+        <div class="campo">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" placeholder="Ej. Carlos Pérez" required />
+        </div>
+
+        <div class="campo-doble">
+          <div class="campo">
+            <label for="telefono">Teléfono / WhatsApp</label>
+            <input type="tel" id="telefono" placeholder="300 123 4567" required />
+          </div>
+          <div class="campo">
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" placeholder="carlos@correo.com" required />
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="tipo_seguro">¿Qué seguro te interesa?</label>
+         <select id="tipo_seguro" required>
+          <option value="">Selecciona una opción...</option>
+          <optgroup label="Personas y Familias">
+            <option value="Autos">Seguro de Autos</option>
+            <option value="Vida">Seguro de Vida</option>
+            <option value="Salud">Seguro de Salud</option>
+            <option value="Hogar">Seguro de Hogar</option>
+          </optgroup>
+          <optgroup label="Empresas e Ingeniería">
+            <option value="Fianzas">Fianzas y Cumplimiento</option>
+            <option value="Obras Civiles">Obras Civiles</option>
+            <option value="Rotura de Maquinaria">Rotura de Maquinaria</option>
+            <option value="Transportes">Transportes</option>
+            <option value="Navegacion y Casco">Navegación y Casco (NC)</option>
+            <option value="ARL">ARL y Riesgos Laborales</option>
+          </optgroup>
+        </select>
+        </div>
+
+        <div class="campo">
+          <label for="mensaje">Cuéntanos brevemente qué necesitas</label>
+          <textarea id="mensaje" rows="4" placeholder="Ej. Quiero cotizar seguro todo riesgo para un Mazda 3 2023..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-primario btn-full" id="btn-enviar">
+          Enviar solicitud
+        </button>
+
+        <p id="estado-envio" class="estado-envio"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pie de página -->
+  <footer class="footer">
+    <div class="contenedor footer-flex">
+      <span>© 2026 Castiblanco Seguros. Todos los derechos reservados.</span>
+      <span>Bogotá, Colombia</span>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+  <script src="script.js"></script>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a 
+    href="https://wa.me/573000000000?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20asesor%C3%ADa%20sobre%20una%20p%C3%B3liza%20de%20seguros." 
+    class="btn-whatsapp-flotante" 
+    target="_blank" 
+    rel="noopener noreferrer"
+    aria-label="Chatear por WhatsApp"
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.126.555 4.12 1.525 5.845l-1.525 5.569 5.714-1.499c1.678.918 3.599 1.442 5.643 1.442 6.627 0 12-5.373 12-12s-5.373-12-12-12zm0 21.819c-1.859 0-3.593-.523-5.069-1.428l-.363-.224-3.767.988 1.006-3.671-.247-.376c-.995-1.517-1.573-3.329-1.573-5.276 0-5.417 4.407-9.825 9.825-9.825 5.417 0 9.825 4.408 9.825 9.825 0 5.418-4.408 9.825-9.825 9.825z"/>
+    </svg>
+  </a>
+
+</body>
+</html>
