@@ -1,11 +1,17 @@
 :root {
-  --bg-claro: #f5f5f2;        /* Blanco hueso / gris piedra suave */
-  --bg-blanco: #ffffff;
-  --azul-marino: #1e2f4d;     /* Color principal corporativo */
-  --azul-oscuro: #142036;
-  --texto: #1a1f2c;
-  --texto-suave: #525d73;
-  --borde: #d9dce2;
+  --color-primario: #0B396E;
+  --color-primario-hover: #082B54;
+  --color-acento: #0F389C;
+  --degradado-hero: linear-gradient(135deg, #0D1B3E 0%, #0A2E7A 100%);
+  --bg-claro: #F6F8FB;
+  --bg-blanco: #FFFFFF;
+  --bg-input: #F8FAFC;
+  --texto: #0F172A;
+  --texto-suave: #64748B;
+  --borde: #E2E8F0;
+  --radio: 12px;
+  --sombra-suave: 0 4px 16px rgba(15, 23, 42, 0.05);
+  --sombra-hover: 0 10px 24px rgba(11, 57, 110, 0.08);
 }
 
 * {
@@ -19,7 +25,7 @@ html {
 }
 
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
   background-color: var(--bg-claro);
   color: var(--texto);
   line-height: 1.6;
@@ -48,14 +54,15 @@ body {
 }
 
 .logo {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--azul-marino);
+  font-size: 1.3rem;
+  font-weight: 800;
+  color: var(--color-primario);
   text-decoration: none;
+  letter-spacing: -0.02em;
 }
 
 .logo span {
-  font-weight: 400;
+  font-weight: 500;
   color: var(--texto-suave);
 }
 
@@ -67,27 +74,34 @@ body {
 
 .menu a {
   text-decoration: none;
-  color: var(--texto);
+  color: var(--texto-suave);
   font-size: 0.95rem;
   font-weight: 500;
+  transition: color 0.2s;
 }
 
 .menu a:hover {
-  color: var(--azul-marino);
+  color: var(--color-primario);
 }
 
 .btn-nav {
-  background: var(--azul-marino);
-  color: #ffffff !important;
-  padding: 8px 16px;
-  border-radius: 6px;
+  background: var(--color-primario);
+  color: #FFFFFF !important;
+  padding: 9px 18px;
+  border-radius: 8px;
+  font-weight: 600 !important;
+  transition: background 0.2s;
 }
 
-/* Hero */
+.btn-nav:hover {
+  background: var(--color-primario-hover);
+}
+
+/* Hero con degradado estilo finanzaseguros */
 .hero {
-  padding: 72px 0;
-  background: var(--bg-blanco);
-  border-bottom: 1px solid var(--borde);
+  padding: 80px 0;
+  background: var(--degradado-hero);
+  color: #FFFFFF;
 }
 
 .hero-grid {
@@ -99,26 +113,28 @@ body {
 
 .etiqueta {
   display: inline-block;
-  background: #e9eef5;
-  color: var(--azul-marino);
-  padding: 4px 12px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #E0F2FE;
+  padding: 5px 14px;
   border-radius: 999px;
   font-size: 0.82rem;
   font-weight: 600;
-  margin-bottom: 14px;
+  margin-bottom: 16px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
 }
 
 .hero h1 {
-  font-size: 2.5rem;
+  font-size: 2.55rem;
   line-height: 1.2;
-  color: var(--azul-oscuro);
+  color: #FFFFFF;
   margin-bottom: 16px;
+  letter-spacing: -0.02em;
 }
 
 .hero p {
-  color: var(--texto-suave);
+  color: #CBD5E1;
   font-size: 1.05rem;
-  margin-bottom: 24px;
+  margin-bottom: 28px;
 }
 
 .hero-botones {
@@ -128,75 +144,117 @@ body {
 }
 
 .btn-primario {
-  background: var(--azul-marino);
-  color: #ffffff;
+  background: var(--color-primario);
+  color: #FFFFFF;
   text-decoration: none;
   border: none;
   padding: 12px 24px;
-  border-radius: 6px;
+  border-radius: 8px;
   font-weight: 600;
   font-size: 0.95rem;
   cursor: pointer;
-  transition: background 0.2s;
+  transition: background 0.2s, transform 0.15s;
 }
 
 .btn-primario:hover {
-  background: var(--azul-oscuro);
+  background: var(--color-primario-hover);
+}
+
+/* Botón primario destacado sobre el fondo oscuro del Hero */
+.hero .btn-primario {
+  background: #FFFFFF;
+  color: var(--color-primario);
+}
+
+.hero .btn-primario:hover {
+  background: #F1F5F9;
 }
 
 .btn-secundario {
   background: transparent;
-  color: var(--azul-marino);
+  color: #FFFFFF;
   text-decoration: none;
-  border: 1px solid var(--azul-marino);
+  border: 1px solid rgba(255, 255, 255, 0.4);
   padding: 12px 24px;
-  border-radius: 6px;
+  border-radius: 8px;
   font-weight: 600;
   font-size: 0.95rem;
+  transition: background 0.2s, border-color 0.2s;
 }
 
+.btn-secundario:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #FFFFFF;
+}
+
+/* Tarjeta translúcida en el Hero */
 .hero-card {
-  background: var(--bg-claro);
-  border: 1px solid var(--borde);
-  border-radius: 10px;
-  padding: 28px;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: var(--radio);
+  padding: 30px;
 }
 
 .hero-card h3 {
-  color: var(--azul-marino);
+  color: #FFFFFF;
   margin-bottom: 10px;
+  font-size: 1.25rem;
+}
+
+.hero-card p {
+  color: #E2E8F0;
+  font-size: 0.95rem;
+  margin-bottom: 0;
 }
 
 .lista-check {
   list-style: none;
-  margin-top: 16px;
+  margin-top: 18px;
 }
 
 .lista-check li {
-  margin-bottom: 8px;
+  margin-bottom: 10px;
   font-weight: 500;
-  color: var(--texto);
+  color: #F8FAFC;
+  font-size: 0.95rem;
 }
 
 /* Secciones */
 .seccion {
-  padding: 68px 0;
+  padding: 72px 0;
 }
 
 .seccion-header {
   text-align: center;
-  max-width: 600px;
-  margin: 0 auto 40px;
+  max-width: 620px;
+  margin: 0 auto 44px;
 }
 
 .seccion-header h2 {
   font-size: 2rem;
-  color: var(--azul-oscuro);
+  color: var(--texto);
   margin-bottom: 8px;
+  letter-spacing: -0.02em;
 }
 
 .seccion-header p {
   color: var(--texto-suave);
+}
+
+/* Subtítulos de categorías */
+.subtitulo-categoria {
+  color: var(--color-primario);
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-top: 48px;
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--borde);
+}
+
+.subtitulo-categoria:first-of-type {
+  margin-top: 12px;
 }
 
 /* Grid de Servicios */
@@ -206,71 +264,34 @@ body {
   gap: 20px;
 }
 
+.grid-personas {
+  grid-template-columns: repeat(2, 1fr);
+}
+
 .tarjeta-servicio {
   background: var(--bg-blanco);
   border: 1px solid var(--borde);
-  border-radius: 8px;
+  border-radius: var(--radio);
   padding: 24px;
-  transition: transform 0.2s, border-color 0.2s;
+  box-shadow: var(--sombra-suave);
+  transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s;
 }
 
 .tarjeta-servicio:hover {
   transform: translateY(-4px);
-  border-color: var(--azul-marino);
+  border-color: var(--color-acento);
+  box-shadow: var(--sombra-hover);
 }
 
 .tarjeta-servicio h3 {
-  color: var(--azul-marino);
+  color: var(--color-primario);
   margin-bottom: 8px;
-  font-size: 1.15rem;
+  font-size: 1.12rem;
 }
 
 .tarjeta-servicio p {
   color: var(--texto-suave);
-  font-size: 0.95rem;
-}
-
-/* Sección Oscura (Beneficios) */
-.seccion-oscura {
-  background: var(--azul-marino);
-  color: #ffffff;
-}
-
-.beneficios-grid {
-  display: grid;
-  grid-template-columns: 1fr 1.2fr;
-  gap: 40px;
-  align-items: center;
-}
-
-.beneficios-grid h2 {
-  font-size: 1.9rem;
-  margin-bottom: 12px;
-}
-
-.beneficios-grid p {
-  color: #cbd5e1;
-}
-
-.beneficios-lista {
-  display: grid;
-  gap: 16px;
-}
-
-.beneficio-item {
-  background: rgba(255, 255, 255, 0.08);
-  padding: 16px 20px;
-  border-radius: 8px;
-}
-
-.beneficio-item strong {
-  display: block;
-  margin-bottom: 4px;
-}
-
-.beneficio-item span {
-  color: #e2e8f0;
-  font-size: 0.92rem;
+  font-size: 0.94rem;
 }
 
 /* Cotizar */
@@ -282,9 +303,10 @@ body {
 }
 
 .cotizar-info h2 {
-  color: var(--azul-oscuro);
-  font-size: 1.9rem;
+  color: var(--texto);
+  font-size: 1.95rem;
   margin-bottom: 12px;
+  letter-spacing: -0.02em;
 }
 
 .cotizar-info p {
@@ -300,8 +322,9 @@ body {
 .formulario {
   background: var(--bg-blanco);
   border: 1px solid var(--borde);
-  border-radius: 10px;
-  padding: 28px;
+  border-radius: var(--radio);
+  padding: 32px;
+  box-shadow: var(--sombra-suave);
 }
 
 .campo {
@@ -311,33 +334,38 @@ body {
 .campo-doble {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 12px;
+  gap: 14px;
 }
 
 .campo label {
   display: block;
-  font-size: 0.88rem;
+  font-size: 0.85rem;
   font-weight: 600;
   margin-bottom: 6px;
-  color: var(--azul-oscuro);
+  color: var(--texto);
 }
 
 .campo input,
 .campo select,
 .campo textarea {
   width: 100%;
-  padding: 10px 12px;
+  padding: 11px 12px;
+  background-color: var(--bg-input);
   border: 1px solid var(--borde);
-  border-radius: 6px;
+  border-radius: 8px;
   font-size: 0.95rem;
   font-family: inherit;
+  color: var(--texto);
+  transition: border-color 0.2s, background-color 0.2s, box-shadow 0.2s;
 }
 
 .campo input:focus,
 .campo select:focus,
 .campo textarea:focus {
   outline: none;
-  border-color: var(--azul-marino);
+  background-color: #FFFFFF;
+  border-color: var(--color-acento);
+  box-shadow: 0 0 0 3px rgba(15, 56, 156, 0.12);
 }
 
 .btn-full {
@@ -367,12 +395,35 @@ body {
   gap: 12px;
 }
 
+/* Botón flotante de WhatsApp */
+.btn-whatsapp-flotante {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 56px;
+  height: 56px;
+  background-color: #25D366;
+  color: #FFFFFF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+  z-index: 1000;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.btn-whatsapp-flotante:hover {
+  transform: scale(1.08);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.28);
+}
+
 /* Responsive */
 @media (max-width: 820px) {
   .hero-grid,
-  .beneficios-grid,
   .cotizar-wrap,
   .grid-servicios,
+  .grid-personas,
   .campo-doble {
     grid-template-columns: 1fr;
   }
@@ -384,44 +435,4 @@ body {
   .hero h1 {
     font-size: 2rem;
   }
-}
-.subtitulo-categoria {
-  color: var(--azul-marino);
-  font-size: 1.35rem;
-  margin-top: 48px;      /* Da aire entre las dos categorías */
-  margin-bottom: 20px;   /* Separa el título de sus tarjetas */
-  padding-bottom: 10px;
-  border-bottom: 2px solid var(--borde);
-}
-
-/* Quita el margen extra solo al primer subtítulo */
-.subtitulo-categoria:first-of-type {
-  margin-top: 12px;
-}
-
-/* Para que las 4 tarjetas de Personas queden en 2x2 o 4 en línea sin dejar huecos */
-.grid-personas {
-  grid-template-columns: repeat(2, 1fr);
-}
-/* Botón flotante de WhatsApp */
-.btn-whatsapp-flotante {
-  position: fixed;
-  bottom: 24px;
-  right: 24px;
-  width: 56px;
-  height: 56px;
-  background-color: #25D366;
-  color: #ffffff;
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
-  z-index: 1000;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.btn-whatsapp-flotante:hover {
-  transform: scale(1.08);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
 }

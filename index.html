@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Asesoría en Seguros | Protección a tu medida</title>
+  <title>G & C Seguros | Asesoría a tu medida</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -11,10 +11,10 @@
   <!-- Barra de navegación -->
   <header class="navbar">
     <div class="contenedor nav-flex">
-      <a href="#inicio" class="logo">G & C <span>Seguros</span></a>
+      <a href="#inicio" class="logo">G &amp; C <span>Seguros</span></a>
       <nav class="menu">
+        <a href="#inicio">Inicio</a>
         <a href="#servicios">Servicios</a>
-        <a href="#beneficios">Por qué elegirnos</a>
         <a href="#cotizar" class="btn-nav">Solicitar cotización</a>
       </nav>
     </div>
@@ -47,7 +47,7 @@
     </div>
   </section>
 
- <!-- Sección de Servicios (Personas y Empresas) -->
+  <!-- Sección de Servicios (Personas y Empresas) -->
   <section id="servicios" class="seccion">
     <div class="contenedor">
       <div class="seccion-header">
@@ -113,12 +113,13 @@
     </div>
   </section>
 
-  <!-- Formulario de Cotización (Aquí conectaremos Supabase / SQL) -->
+  <!-- Formulario de Cotización (Conectado a Supabase) -->
   <section id="cotizar" class="seccion">
     <div class="contenedor cotizar-wrap">
       <div class="cotizar-info">
         <h2>Solicitar asesoría o cotización</h2>
         <p>Déjanos tus datos y el tipo de seguro que te interesa. Nos pondremos en contacto contigo muy pronto.</p>
+        <!-- TODO: Reemplazar por el teléfono y correo reales -->
         <p class="dato-contacto"><strong>WhatsApp / Tel:</strong> +57 300 000 0000</p>
         <p class="dato-contacto"><strong>Correo:</strong> asesor@ejemplo.com</p>
       </div>
@@ -142,23 +143,23 @@
 
         <div class="campo">
           <label for="tipo_seguro">¿Qué seguro te interesa?</label>
-         <select id="tipo_seguro" required>
-          <option value="">Selecciona una opción...</option>
-          <optgroup label="Personas y Familias">
-            <option value="Autos">Seguro de Autos</option>
-            <option value="Vida">Seguro de Vida</option>
-            <option value="Salud">Seguro de Salud</option>
-            <option value="Hogar">Seguro de Hogar</option>
-          </optgroup>
-          <optgroup label="Empresas e Ingeniería">
-            <option value="Fianzas">Fianzas y Cumplimiento</option>
-            <option value="Obras Civiles">Obras Civiles</option>
-            <option value="Rotura de Maquinaria">Rotura de Maquinaria</option>
-            <option value="Transportes">Transportes</option>
-            <option value="Navegacion y Casco">Navegación y Casco (NC)</option>
-            <option value="ARL">ARL y Riesgos Laborales</option>
-          </optgroup>
-        </select>
+          <select id="tipo_seguro" required>
+            <option value="">Selecciona una opción...</option>
+            <optgroup label="Personas y Familias">
+              <option value="Autos">Seguro de Autos</option>
+              <option value="Vida">Seguro de Vida</option>
+              <option value="Salud">Seguro de Salud</option>
+              <option value="Hogar">Seguro de Hogar</option>
+            </optgroup>
+            <optgroup label="Empresas e Ingeniería">
+              <option value="Fianzas">Fianzas y Cumplimiento</option>
+              <option value="Obras Civiles">Obras Civiles</option>
+              <option value="Rotura de Maquinaria">Rotura de Maquinaria</option>
+              <option value="Transportes">Transportes</option>
+              <option value="Navegacion y Casco">Navegación y Casco (NC)</option>
+              <option value="ARL">ARL y Riesgos Laborales</option>
+            </optgroup>
+          </select>
         </div>
 
         <div class="campo">
@@ -178,16 +179,15 @@
   <!-- Pie de página -->
   <footer class="footer">
     <div class="contenedor footer-flex">
-      <span>© 2026 Castiblanco Seguros. Todos los derechos reservados.</span>
+      <span>© 2026 G &amp; C Seguros. Todos los derechos reservados.</span>
       <span>Bogotá, Colombia</span>
     </div>
   </footer>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-
   <script src="script.js"></script>
 
-  <!-- Botón flotante de WhatsApp -->
+  <!-- Botón flotante de WhatsApp (TODO: Reemplazar 573000000000 por el número real) -->
   <a 
     href="https://wa.me/573000000000?text=Hola%2C%20me%20gustar%C3%ADa%20recibir%20asesor%C3%ADa%20sobre%20una%20p%C3%B3liza%20de%20seguros." 
     class="btn-whatsapp-flotante" 
